@@ -74,6 +74,10 @@ Note: v10.1.0 was accidentally published to Maven and should NOT be used
 
 # News and noteworthy
 
+v4.1.5 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added a version class with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP` to each syntax module, read from the build-time generated `<artifactId>-version.properties`: `CCiiD16a1Version` (`ph-cii-d16a-1`), `CCiiD16bVersion` (`ph-cii-d16b`), `CCiiD22bVersion` (`ph-cii-d22b`) and `CCiiD25aVersion` (`ph-cii-d25a`)
+
 v4.1.4 - 2026-11-14
 * Added new submodule `ph-cii-bom` with a Maven BOM for all ph-cii artefacts
 * The parent POM now imports `ph-commons-bom` instead of `ph-commons-parent-pom`
